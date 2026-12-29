@@ -1,12 +1,39 @@
-# React + Vite
+# GPT-3 Landing Page
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A React frontend project exploring a multi-section landing page for an AI-themed product. It focuses on component composition, responsive layouts and CSS styling; it does not implement an LLM or chatbot backend.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- Navigation, hero and brand sections
+- Feature, possibility and GPT-3 information sections
+- Calls to action, blog layout and footer
+- Reusable React components and custom CSS
 
-## Expanding the ESLint configuration
+## Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+React 19, Vite, JavaScript, CSS, React Icons and ESLint.
+
+## Local development
+
+```bash
+git clone https://github.com/abdullahfareed01/gpt3.git
+cd gpt3
+npm ci
+npm run dev
+```
+
+Use a recent Node.js release compatible with Vite 7. Open the URL printed by Vite.
+
+```bash
+npm run lint
+npm run build
+npm run preview
+```
+
+## Structure
+
+- `src/components/`: reusable interface components
+- `src/containers/`: major landing-page sections
+- `src/App.jsx`: page composition
+
+This is a frontend practice project, not an official OpenAI product.
